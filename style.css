@@ -141,10 +141,36 @@
     left: 90px;
     bottom: 20px;
 }
+.btn3{
+    border: none;
+    background-color: #8BAC3E;
+    color: white;
+    padding: 15px 15px;
+    border-radius: 50px;
+}
+.toj{
+    background-color: white;
+    color: #8BAC3E;
+    padding: 5px 9px;
+    border-radius: 100%;
+    text-align: center;
+}
+.buts{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 1150px;
+    margin: auto;
+    position: relative;
+    left: 945px;
+}
 
 @media (max-width:500px) {
 
     .d2{
+        display: none;
+    }
+    .buts{
         display: none;
     }
     .pp{
