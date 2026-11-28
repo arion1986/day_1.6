@@ -76,6 +76,10 @@
     left: 720px;
     bottom: 100px;
 }
+.h2{
+    max-width: 1150px;
+    margin: auto;
+}
 .butt{
     display: flex;
     align-items: center;
@@ -91,7 +95,52 @@
     display: none;
 
 }
+.tort1{
+    background-color: #F0FEEB;
+    width: 220px;
+    text-align: center;
+    padding: 30px 0px;
+    border-radius: 10px;
+}
+.d10{
+    display: flex;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+    align-items: start;
+}
+.dii{
+    width: 55px;
+}
+.t3{
+    background-color: #EAEEFA;
+}
+.t4{
+    background-color: #F9EEF3;
+}
+.t5{
+    background-color: #F3F7D9;
+}
+.trt2{
+    padding: 20px 0px 50px 0px;
+    
+    
+    background-image:
+        linear-gradient(
+            rgba(25, 255, 255, 0.9),
+            rgba(255, 255, 25, 0.9)
+        ),
+        url("Mask\ Group.png");
 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.curs{
+    position: relative;
+    left: 90px;
+    bottom: 20px;
+}
 
 @media (max-width:500px) {
 
@@ -164,5 +213,22 @@
     gap: 15px;
 }
 .p2{display: inline;}
+.h2{
+    padding: 15px;
+}
+.trt2{
+    display: none;
+}
+.t{
+    display: none;
+}
+.t3{
+    display: none;
+}
+.d10{
+    width: 90%;
+    padding: 15px;
+    gap: 15px;
+}
 
 }
