@@ -232,6 +232,7 @@
     max-width: 1150px;
     margin: auto;
     justify-content: space-between;
+    padding: 0px 0px 20px 0px;
 }
 .dnt1 p{
     color: gray;
@@ -268,6 +269,9 @@
     margin-left: -120px;
     margin-bottom: -10px;
 }
+.foo{
+    display: none;
+}
 @media (max-width:500px) {
 
     .d2{
@@ -286,6 +290,13 @@
     }
     .all1{
         display: none;
+    }
+    .foo{
+        display: inline;
+        display: flex;
+        text-align: center;
+        justify-content: space-between;
+        padding: 0px 15px 15px 15px;
     }
     .buts{
         display: none;
