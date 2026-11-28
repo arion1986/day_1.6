@@ -8,8 +8,9 @@
     max-width: 1150px;
     margin: auto;
     justify-content: space-between;
-    padding: 20px 0px;
+    padding: 20px 0px 0px 0px;
 }
+
 .d2{
     color: gray;
     display: flex;
@@ -27,6 +28,70 @@
     align-items: center;
     gap: 30px;
 }
+.d4 {
+    width: 1500px;
+    margin: auto;
+    height: 600px;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.9),
+            rgba(255, 255, 255, 0.9)
+        ),
+        url("Mask\ Group.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.btn2{
+    box-shadow: 0px 0px 10px gray;
+}
+.d5{
+    display: flex;
+    align-items: center;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+}
+.h1{
+    font-size: 64px;
+    color: #8BAC3E;
+}
+.d6{
+    width: 445px;
+}
+.img2{
+    border: 50px solid rgba(226, 226, 226, 0.588);
+    border-radius: 50%;
+}
+.d7{
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(255, 255, 255, 0.667);
+    padding: 15px 70px 15px 15px;
+    width: fit-content;
+    border-radius: 15px;
+    left: 720px;
+    bottom: 100px;
+}
+.butt{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.d8{
+    display: none;
+}
+.butt2{
+    display: none;
+}
+.p2{
+    display: none;
+
+}
+
 
 @media (max-width:500px) {
 
@@ -41,5 +106,63 @@
     }
     .img{
     width: 150px;
+   
+} .p1{
+        display: none;
+    }
+    .butt{
+        display: none;
+    }
+.d4{
+    
+    width: 100%;
+    margin: auto;
+    height: 750px;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.9),
+            rgba(255, 255, 255, 0.9)
+        ),
+        url("Mask\ Group.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
+.d5{
+    flex-direction: column;
+   
+}
+.h1{
+    font-size: 45px;
+    margin-left: 15px;
+}
+
+.img2{
+    width: 50%;
+    border: 25px solid rgba(226, 226, 226, 0.588);
+    margin-left: -110px;
+}
+
+
+.d9{
+    padding: 15px;
+}
+.d6{
+    width: 100%;
+}
+.d7{
+    
+    left: 20px;
+    bottom: 80px;
+
+}
+.butt2{
+    display: inline;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.p2{display: inline;}
+
 }
