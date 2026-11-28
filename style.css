@@ -155,22 +155,142 @@
     border-radius: 100%;
     text-align: center;
 }
+.all{
+    display: flex;
+    align-items: center;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+}
+.don{
+    background-color: #E6F3F5;
+    width: 250px;
+    padding: 20px 0px 40px 20px;
+    border-radius: 15px;
+}
 .buts{
     display: flex;
     align-items: center;
     gap: 10px;
+    justify-content: end;
+    
+   
+    position: relative;
+    left: 0px;
+   
+}
+.don .dn1{
+    background-color: #E6F3F5;
+}
+.dn2{
+    background-color: #EAEEFA;
+}
+.dn3{
+    background-color: #F9EEF3;
+}
+.dn4{
+    background-color: #F9EEF3;
+}
+.dn5 .dn6{
+  background-color: #F3F7D9;
+}
+.dn7{
+    background-color: #EAEEFA;
+}
+.dn5{
+     background-image:
+        linear-gradient(
+            rgba(255, 255, 2, 0.9),
+            rgba(25, 255, 255, 0.9)
+        ),
+        url("Mask\ Group.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;padding:20px 0px 10px 20px ;
+}
+.curs2{
+  position: relative;
+  left: 130px;
+}
+.butt3{
+    padding: 15px 30px;
+    background-color: #8BAC3E;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    text-align: center;
+    width: 140px;
+    
+}
+.b{
+    width: 130px;
+    margin: auto;
+}
+.dnt1{
+    display: flex;
     max-width: 1150px;
     margin: auto;
-    position: relative;
-    left: 945px;
+    justify-content: space-between;
+}
+.dnt1 p{
+    color: gray;
+}
+.input{
+    padding: 0px ;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    padding: 0px 0px 0px 10px;
+}
+.ff{
+    border: 2px solid gray;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+}
+.la{
+    padding: 10px 10px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-color: #8BAC3E;
+    color: white;
+    border: none;
+}
+.ppp{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
 }
 
+.lo{
+    margin-left: -120px;
+    margin-bottom: -10px;
+}
 @media (max-width:500px) {
 
     .d2{
         display: none;
     }
+    .b{
+        display: none;
+    }
+    .all{
+        flex-direction: column;
+    }
+    .don{
+        width: 85%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .all1{
+        display: none;
+    }
     .buts{
+        display: none;
+    }
+    .dnt1{
         display: none;
     }
     .pp{
@@ -208,6 +328,7 @@
     flex-direction: column;
    
 }
+
 .h1{
     font-size: 45px;
     margin-left: 15px;
